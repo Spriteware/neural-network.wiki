@@ -1,7 +1,7 @@
 # What is this 'neural-network' lib
 
 This piece of code is a neural network implementation in Javascript. You can see an example of what it does here : https://franpapers.com/en/2017-neural-network-implementation-in-javascript-by-an-example/
-The main idea was to do something that can help to visualize the network and its modification through backpropagation for example. Here's an example:
+The main idea was to do something that can **help to visualize the network and its modification** through backpropagation for example. Here's an example:
 
 ![Visualization example](https://franpapers.com/wp-content/uploads/2017/10/Capture.png)
 
